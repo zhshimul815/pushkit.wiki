@@ -73,7 +73,7 @@ Once local changes look right:
 npm run deploy
 ```
 
-Apply remote migrations first if your change included schema updates. See [[Deployment]] for the full production checklist and [[Updating PushKit]] considerations such as backing up D1 before an upgrade — in short, export first, migrate second, deploy third.
+Apply remote migrations first if your change included schema updates. See [[Deployment]] for the full production checklist. When updating an existing install, back up your D1 database first: export first, migrate second, deploy third.
 
 ## Related pages
 
